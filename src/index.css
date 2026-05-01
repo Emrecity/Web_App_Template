@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+.text-header {
+  @apply text-lg sm:text-2xl lg:text-4xl font-extrabold bg-linear-to-r from-[#ECCB10] to-[#0966BD] bg-clip-text text-transparent;
+}
+.text-subhead {
+  @apply text-lg sm:text-xl lg:text-2xl font-bold bg-linear-to-r from-[#ECCB10] to-[#0966BD] bg-clip-text text-transparent;
+}
+.text-normal {
+  @apply text-lg font-bold bg-linear-to-r from-[#ECCB10] to-50% to-[#0966BD] bg-clip-text text-transparent;
+}
+.text-primary {
+  @apply text-lg font-bold text-[#3692e9] dark:text-slate-300;
+}
+.glass-bg {
+  @apply bg-white/10 backdrop-blur-[2px] rounded-xl border border-white/40 before:content-[''] before:absolute before:inset-0 before:rounded-2xl before:border-white/20 p-5;
+}
+.btn-primary {
+  @apply bg-[#ECCB10] text-[#0966BD] p-2 max-w-svw sm:w-sm rounded-md m-2 hover:uppercase hover:bg-amber-400;
+}
